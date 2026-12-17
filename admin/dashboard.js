@@ -2071,7 +2071,7 @@ async function initializeSupabase() {
 
   let configModule;
   try {
-    configModule = await import('./supabase-config.js');
+    configModule = await import('../content/supabase-public-config.js');
   } catch {
     showAuthState(
       'error',
