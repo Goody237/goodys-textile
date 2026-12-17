@@ -2050,7 +2050,7 @@ async function initializeSupabase() {
 
   let configResponse;
   try {
-    configResponse = await fetch('./supabase-config.js', {
+    configResponse = await fetch('../content/supabase-public-config.js', {
       method: 'HEAD',
       cache: 'no-store'
     });
