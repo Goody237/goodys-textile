@@ -1,0 +1,7 @@
+/* Small readability refinements for the existing Shop card layout. */
+.shop-section .product-card-body{padding:1.15rem 1rem 1.05rem}
+.shop-section .product-card h3{color:#17120e;font-size:1.5rem;line-height:1.16;margin:.3rem 0 .58rem}
+.shop-section .product-card h3 a{letter-spacing:-.015em}
+.shop-section .product-price{color:#3d2a12;font-size:.98rem;font-weight:600;letter-spacing:.01em;margin:.25rem 0 .7rem}
+.shop-section .availability{margin-bottom:.85rem}
+@media(max-width:480px){.shop-section .product-card-body{padding:.9rem .8rem}.shop-section .product-card h3{font-size:1.28rem}.shop-section .product-price{font-size:.9rem}}
